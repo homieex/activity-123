@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Homepage</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById('mobile-menu');
+      menu.classList.toggle('hidden');
+    }
+  </script>
+</head>
+<body class="bg-gray-100">
+  <!-- Navbar -->
+  <nav class="bg-white shadow-md fixed w-full top-0 left-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between h-16 items-center">
+        
+        
+        <!-- Brand Logo -->
+       <div class="flex items-center space-x-3">
+<img src="OIP.jpg" alt="Logo" class="rounded-full" style="width:60px; height:60px;">
+<span class="font-bold text-xl text-black-600">PAOLO ANTONIO REONAL</span>
+</div>
+
+        <!-- Desktop Menu -->
+    <div class="hidden md:flex gap-6">
+    <a href="#home" class="nav-link border-b-2 border-transparent
+                        hover:border-orange-400 hover:text-orange-400 transition">Home</a>
+    <a href="#about" class="nav-link border-b-2 border-transparent hover:border-orange-400 
+                        hover:text-orange-400 transition">About</a>
+    <a href="#projects" class="nav-link border-b-2 border-transparent hover:border-orange-400 
+                        hover:text-orange-400 transition">Projects</a>
+    <a href="#contact" class="nav-link border-b-2 border-transparent hover:border-orange-400 
+                        hover:text-orange-400 transition">Contact</a>
+ 
+                        <!-- hamburger -->
+    <button class="md:hidden text-2xl" onclick="toggleMenu()">☰</button>
+  </nav>
+
+  
+  <div id="mobileMenu" class="hidden flex-col bg-gray-700 text-white md:hidden">
+    <a href="#home" class="px-6 py-3 hover:bg-gray-600 nav-link">Home</a>
+    <a href="#about" class="px-6 py-3 hover:bg-gray-600 nav-link">About me</a>
+    <a href="#projects" class="px-6 py-3 hover:bg-gray-600 nav-link">Projects</a>
+    <a href="#contact" class="px-6 py-3 hover:bg-gray-600 nav-link">Contact me</a>
+
+        <!-- Mobile Hamburger -->
+        <div class="md:hidden flex items-center">
+          <button onclick="toggleMenu()" class="text-gray-700 hover:text-blue-600 focus:outline-none">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white shadow-md">
+      <div class="px-4 py-2 space-y-2">
+        <a href="#home" class="block text-gray-700 hover:text-blue-600">Home</a>
+        <a href="#about" class="block text-gray-700 hover:text-blue-600">About</a>
+        <a href="#projects" class="block text-gray-700 hover:text-blue-600">projects</a>
+        <a href="#contact" class="block text-gray-700 hover:text-blue-600">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+<section id="home" class="active min-h-screen flex flex-col justify-center items-center text-center bg-gray-100 pt-24">
+    <img src="JOHN ROLAND.jpg" class="w-36 h-36 rounded-full border-4 border-gray-700 mb-4"
+         alt="Profile Picture">
+    <h1 class="text-4xl font-bold mb-2">WELCOME TO MY HOMEPAGE</h1>
+    <p class="max-w-md text-gray-700">
+        hello</p>
+    <button class="mt-6 px-6 py-3 bg-orange-500 text-white rounded-lg hover:bg-green-600 transition">
+      View My Work
+    </button>
+  </section>
+
+ <section id="about" class="min-h-screen max-w-3xl mx-auto pt-24 px-4 bg-gray-200">
+    <h2 class="text-3xl font-bold mb-4">About myself</h2>
+    <p class="text-gray-700 mb-6">
+      I am a web developer building a clean, user-friendly, 
+      and responsive websites.</p>
+
+
+      
+
+    <h3 class="text-2xl font-semibold mt-6">Skills</h3>
+    <ul class="list-disc pl-6 text-gray-800 space-y-1">
+      <li>HTML and CSS</li>
+      <li> Designer</li>
+    </ul>
+
+    <h3 class="text-2xl font-semibold mt-6">Work Experience</h3>
+    <div class="border-l-4 border-gray-600 pl-4 space-y-4">
+      <div>
+        <h4 class="font-bold">Frontend Developer present</h4>
+        <p class="text-gray-700">
+            Building simple web front end designs</p>
+      </div>
+      <div>
+        <h4 class="font-bold">Intern – 2022</h4>
+        <p class="text-gray-700">
+            Assisted in web development projects and learned industry best practices.</p>
+      </div>
+    </div>
+
+    <h3 class="text-2xl font-semibold mt-6">Education</h3>
+    <p class="text-gray-700">
+        Information-technology 3 years course</p>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 bg-gray-100 text-center">
+    <h2 class="text-3xl font-bold text-gray-800 mb-4">Contact</h2>
+    <p class="text-gray-600 max-w-xl mx-auto mb-6">Get in touch with us for collaborations or inquiries.</p>
+    <a href="mailto:info@mybrand.com" class="px-6 py-3 bg-blue-600 text-white rounded-full hover:bg-blue-700">Email Us</a>
+  </section>
+
+  <section class="bg-gray-50 py-12">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-center mb-10">🚀 My Projects</h2>
+    
+    <!-- Project Grid -->
+    <div class="grid md:grid-cols-3 gap-8">
+      
+      <!-- Project Card -->
+      <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300">
+        <div class="h-48 bg-gray-200 flex items-center justify-center">
+          <img src="ninja.jpg" alt="">
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-semibold mb-2">Project One</h3>
+          <p class="text-gray-600 mb-4">
+            A short description about the project goes here. Highlight the main idea or goal.
+          </p>
+          <div class="flex flex-wrap gap-2">
+            <span class="bg-blue-100 text-blue-700 text-sm px-3 py-1 rounded-full">React</span>
+            <span class="bg-green-100 text-green-700 text-sm px-3 py-1 rounded-full">TailwindCSS</span>
+            <span class="bg-yellow-100 text-yellow-700 text-sm px-3 py-1 rounded-full">API</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project Card -->
+      <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300">
+        <div class="h-48 bg-gray-200 flex items-center justify-center">
+          <img src="Courage-the-Cowardly-Dog-Muriel-Courage-Chair-Cropped.avif" alt="">
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-semibold mb-2">Project Two</h3>
+          <p class="text-gray-600 mb-4">
+            Another description that explains what this project is about and why it’s cool.
+          </p>
+          <div class="flex flex-wrap gap-2">
+            <span class="bg-purple-100 text-purple-700 text-sm px-3 py-1 rounded-full">Next.js</span>
+            <span class="bg-pink-100 text-pink-700 text-sm px-3 py-1 rounded-full">GraphQL</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project Card -->
+      <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300">
+        <div class="h-48 bg-gray-200 flex items-center justify-center">
+          <img src="arf.jpg" alt="">
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-semibold mb-2">Project Three</h3>
+          <p class="text-gray-600 mb-4">
+            Write a quick overview of what the project does and the technologies involved.
+          </p>
+          <div class="flex flex-wrap gap-2">
+            <span class="bg-red-100 text-red-700 text-sm px-3 py-1 rounded-full">Vue</span>
+            <span class="bg-indigo-100 text-indigo-700 text-sm px-3 py-1 rounded-full">Firebase</span>
+            <span class="bg-gray-100 text-gray-700 text-sm px-3 py-1 rounded-full">CSS</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<script>
+    
+   
+  </script>
+
+</body>
+</html>
